@@ -1,0 +1,32 @@
+*{
+    
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    background: #fff;
+    font-family: 'DMSans', sans-serif;
+}
+
+.container{
+    max-width: 1300px;
+    width: 90%;
+    margin: auto;
+    padding: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #696871;
+    font-size: 15px;
+
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap:40px; 
+}
